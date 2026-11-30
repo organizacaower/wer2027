@@ -1,4 +1,4 @@
-﻿/**
+/**
  * WEBSITE: https://themefisher.com
  * TWITTER: https://twitter.com/themefisher
  * FACEBOOK: https://www.facebook.com/themefisher
@@ -10126,6 +10126,10 @@ textarea.form-control {
 img.profile-img {
   border-radius: 50%;
   width: 110px;
+  height: 110px;
+  object-fit: cover;
+  object-position: center 20%;
+  flex-shrink: 0;
 }
 
 .badge {
