@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>WER2026 - Regular Research Track</title>
+  <title>WER2027 - Regular Research Track (WER-RRT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
@@ -29,13 +29,10 @@
   <!-- Navigation -->
   <header class="navigation bg-tertiary">
     <div id="navbar"></div>
-
     <script>
       $(function(){
         $('#navbar').load('navbar.html')
       })
-
-      document.getElementById('change-lang').innerHTML = 'Chau'
     </script>
   </header>
   <!-- /Navigation -->
@@ -45,65 +42,72 @@
       <div class="row justify-content-center">
         <div class="col-lg-10">
           <div class="mb-5">
-            <h2 class="mb-4" style="line-height:1.5">Regular Research Track (WER-RT)
-            </h2>
+            <h2 class="mb-4" style="line-height:1.5">Regular Research Track (WER-RRT)</h2>
 
             <div class="content">
-              <h3 id="heading-1" class="text-success">Important dates</h3>
+              <h3 id="heading-1" class="text-success">Important Dates</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
-              
+              <p>
+                This track welcomes original research contributions to Requirements Engineering, including empirical studies,
+                systematic literature reviews, surveys, methodological proposals, theoretical contributions, and evaluations
+                of methods, techniques, tools, and processes.
+              </p>
+              <p><strong>Page limit:</strong> 14 pages.</p>
+
               <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
 
               <h3 class="text-success">Organization</h3>
               <h4 id="heading-4">Chairs</h4>
               <ul>
-                <li><b>Marcela Ridao</b> &#8212; Universidad Nacional del Centro de la Provincia de Buenos Aires, Argentina</li>
-                    <li><b>Henrique Prado de Sá Sousa</b> &#8212; Universidade Federal do Estado do Rio de Janeiro (UNIRIO), Brazil</li>
-                    <li><b>Pablo Thomas</b> &#8212; Universidad Nacional de La Plata, Argentina</li>
+                <li><b>Pablo Thomas</b> &#8212; Universidad Nacional de La Plata (UNLP), Argentina</li>
+                <li><b>Renato Bulcão</b> &#8212; Universidade Federal de Goiás (UFG), Brazil</li>
+                <li><b>Isabel Sofia Sousa Brito</b> &#8212; Instituto Politécnico de Beja (IPBeja), Portugal</li>
               </ul>
               <h4 id="heading-4">Program Committee</h4>
               <ul id="committee-list"></ul>
-
             </div>
           </div>
         </div>
       </div>
     </div>
+  </div>
 
-<!-- footer -->
+  <!-- footer -->
   <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-<!-- footer -->
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
-    <!-- # JS Plugins -->
-    <script src="../plugins/jquery/jquery.min.js"></script>
-    <script src="../plugins/bootstrap/bootstrap.min.js"></script>
-    <script src="../plugins/slick/slick.min.js"></script>
-    <script src="../plugins/scrollmenu/scrollmenu.min.js"></script>
-    <script src="../js/cfp_fechasGenerico.js"></script>
-    <script src="../js/program_comite_loader.js"></script>
+  <!-- # JS Plugins -->
+  <script src="../plugins/jquery/jquery.min.js"></script>
+  <script src="../plugins/bootstrap/bootstrap.min.js"></script>
+  <script src="../plugins/slick/slick.min.js"></script>
+  <script src="../plugins/scrollmenu/scrollmenu.min.js"></script>
+  <script src="../js/cfp_fechasGenerico.js"></script>
+  <script src="../js/program_comite_loader.js"></script>
 
-    <!-- Main Script -->
-    <script src="../js/script.js"></script>
+  <!-- Main Script -->
+  <script src="../js/script.js"></script>
 
 </body>
 </html>

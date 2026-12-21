@@ -2,23 +2,23 @@
   "RRT": {
     "nombre": "Regular Research Track",
     "abstract": {
-      "original": ["09/03/2026"],
-      "actual": "16/03/2026",
-      "status": ["extended"]
+      "original": null,
+      "actual": "08/03/2027",
+      "status": []
     },
     "paper": {
-      "original": ["16/03/2026"],
-      "actual": "23/03/2026",
-      "status": ["extended"]
+      "original": null,
+      "actual": "15/03/2027",
+      "status": []
     },
     "notification": {
       "original": null,
-      "actual": "11/05/2026",
+      "actual": "14/05/2027",
       "status": []
     },
     "cameraReady": {
       "original": null,
-      "actual": "30/05/2026",
+      "actual": "31/05/2027",
       "status": []
     }
   },
@@ -49,22 +49,22 @@
     "nombre": "Industry Track",
     "abstract": {
       "original": null,
-      "actual": "06/04/2026",
+      "actual": "08/03/2027",
       "status": []
     },
     "paper": {
       "original": null,
-      "actual": "13/04/2026",
+      "actual": "15/03/2027",
       "status": []
     },
     "notification": {
       "original": null,
-      "actual": "11/05/2026",
+      "actual": "14/05/2027",
       "status": []
     },
     "cameraReady": {
       "original": null,
-      "actual": "30/05/2026",
+      "actual": "31/05/2027",
       "status": []
     }
   },
@@ -72,22 +72,22 @@
     "nombre": "Master Doctoral Track",
     "abstract": {
       "original": null,
-      "actual": "31/03/2026",
+      "actual": "08/03/2027",
       "status": []
     },
     "paper": {
       "original": null,
-      "actual": "06/04/2026",
+      "actual": "15/03/2027",
       "status": []
     },
     "notification": {
       "original": null,
-      "actual": "11/05/2026",
+      "actual": "14/05/2027",
       "status": []
     },
     "cameraReady": {
       "original": null,
-      "actual": "30/05/2026",
+      "actual": "31/05/2027",
       "status": []
     }
   },
@@ -95,22 +95,22 @@
     "nombre": "Tutorial Track",
     "abstract": {
       "original": null,
-      "actual": "06/04/2026",
+      "actual": "08/03/2027",
       "status": []
     },
     "paper": {
       "original": null,
-      "actual": "13/04/2026",
+      "actual": "15/03/2027",
       "status": []
     },
     "notification": {
       "original": null,
-      "actual": "11/05/2026",
+      "actual": "14/05/2027",
       "status": []
     },
     "cameraReady": {
       "original": null,
-      "actual": "30/05/2026",
+      "actual": "31/05/2027",
       "status": []
     }
   },

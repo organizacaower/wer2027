@@ -1,14 +1,12 @@
-<!DOCTYPE html>
-
-<html lang="pt-br">
-
+﻿<!DOCTYPE html>
+<html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>WER2026 - Master's y Doctoral Track </title>
+  <title>WER2027 - Master's and Doctoral Track (WER-MDT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
-  <link rel="shortcut icon" href="../images/wer/lwer.png" type="image/x-icon">
+  <link rel="shortcut icon" href="../images/wer/wer.png" type="image/x-icon">
   <link rel="icon" href="../images/wer/wer.png" type="image/x-icon">
 
   <!-- # Google Fonts -->
@@ -28,83 +26,83 @@
 </head>
 
 <body data-track="MDT">
+  <!-- Navigation -->
+  <header class="navigation bg-tertiary">
+    <div id="navbar"></div>
+    <script>
+      $(function(){
+        $('#navbar').load('navbar.html')
+      })
+    </script>
+  </header>
+  <!-- /Navigation -->
 
-    <!-- Navigation -->
-    <header class="navigation bg-tertiary">
-      <div id="navbar"></div>
-  
-      <script>
-        $(function(){
-          $('#navbar').load('navbar.html')
-        })
-        
-  
-        document.getElementById('change-lang').innerHTML = 'Chau'
-      </script>
-    </header>
-
-
-  <div class="section">
+  <div class="section-sm">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-10">
           <div class="mb-5">
-            <h2 class="mb-4" style="line-height:1.5">Track de trabajos Doctorales y de Maestría (WER-MDT)
-            </h2>
+            <h2 class="mb-4" style="line-height:1.5">Master’s and Doctoral Track (WER-MDT)</h2>
 
             <div class="content">
-             <h3 id="heading-1" class="text-success">Fechas importantes</h3>
+              <h3 id="heading-1" class="text-success">Fechas Importantes</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
-              <p>Es recomendado, aunque no es obligatorio, que la investigación se encuentre en un estado intermedio, de forma tal de que las sugerencias de los especialistas puedan ser consideradasnen los trabajos.</p>
-              <p>Durante el evento, los trabajos seleccionados deben ser presentados por los estudiantes. En esta ocasión, ellos recibirán una opinión y críticas positivas de un panel de invitados, compuesto por investigadores en el campo de la ingeniería de requerimientos, como así también de la audiencia.</p>
+              <p>
+                Los trabajos de Maestría (MSc) y Doctorado (PhD) deben estar en curso. Aunque no es obligatorio,
+                recomendamos que la investigación se encuentre en una etapa intermedia para que las sugerencias de los
+                expertos puedan incorporarse en el trabajo de MSc y PhD. Los trabajos recibirán retroalimentación del
+                Comité de Programa incluyendo preguntas y sugerencias sobre su contenido. Los autores deberán utilizar
+                estos comentarios para preparar la versión final del artículo.
+              </p>
+              <p>
+                Durante el evento, los trabajos de MSc y PhD seleccionados serán presentados por los estudiantes, quienes
+                recibirán retroalimentación y críticas constructivas de un panel de investigadores invitados en el área
+                de Ingeniería de Requisitos, así como del público asistente.
+              </p>
+              <p><strong>Límite de páginas:</strong> MSc: 7 páginas | PhD: 10 páginas.</p>
+
               <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
 
-            <h3 id="heading-1" class="text-success">Organización</h3>
-
-            <ul>
-              <li>
-                <h4 id="heading-4">Coordinación del track</h4>
-                <ul>
-                  <li>Márcia Lucena, Universidade Federal de Rio Grande do Norte, Brasil</li>
-                  <li>Renato Bulcão, Universidade Federal Goiás (UFG), Brasil</li><br>
-                </ul>
-              </li>
-              <li>
-                <h4 id="heading-4">Comite de programa</h4>
-                <ul id="committee-list"></ul>
-              </li>
-            </ul>
-
+              <h3 class="text-success">Organización</h3>
+              <h4 id="heading-4">Coordinadores del track</h4>
+              <ul>
+                <li><b>Marcia Lucena</b> &#8212; Universidade Federal do Rio Grande do Norte (UFRN), Brasil</li>
+                <li><b>Henrique Prado de Sá Sousa</b> &#8212; Universidade Federal do Estado do Rio de Janeiro (UNIRIO), Brasil</li>
+              </ul>
+              <h4 id="heading-4">Comité de Programa</h4>
+              <ul id="committee-list"></ul>
+            </div>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-<!-- footer -->
+  <!-- footer -->
   <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-<!-- footer -->
-
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
   <!-- # JS Plugins -->
   <script src="../plugins/jquery/jquery.min.js"></script>
@@ -118,5 +116,4 @@
   <script src="../js/script.js"></script>
 
 </body>
-
 </html>

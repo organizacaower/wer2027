@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>WER2026 - Industry Track </title>
+  <title>WER2027 - Industry Track (WER-IT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
@@ -29,18 +29,15 @@
   <!-- Navigation -->
   <header class="navigation bg-tertiary">
     <div id="navbar"></div>
-
     <script>
       $(function(){
         $('#navbar').load('navbar.html')
       })
-
-      document.getElementById('change-lang').innerHTML = 'Chau'
     </script>
   </header>
   <!-- /Navigation -->
 
-  <div class="section">
+  <div class="section-sm">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-10">
@@ -48,30 +45,53 @@
             <h2 class="mb-4" style="line-height:1.5">Industry Track (WER-IT)</h2>
 
             <div class="content">
-              <h3 id="heading-1" class="text-success">Important dates</h3>
+              <h3 id="heading-1" class="text-success">Important Dates</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
-              <p>The Industry Track aims to foster collaboration between academia and industry.</p>
+              <p>
+                This track welcomes experience reports and case studies describing the application of Requirements
+                Engineering practices, methods, techniques, and tools in real-world industrial settings. Submissions may
+                address practical challenges, solutions adopted, lessons learned, successful initiatives, and unsuccessful
+                experiences, providing insights that can benefit other practitioners and organizations.
+              </p>
+              <p>
+                Papers submitted to the Industry Track will be evaluated primarily based on their practical relevance,
+                applicability, clarity of the experience reported, and lessons learned, rather than on the theoretical or
+                scientific contributions expected from research papers.
+              </p>
+              <p>Case presentation papers must contain the following elements:</p>
+              <ul>
+                <li>Abstract and Keywords</li>
+                <li>Introduction</li>
+                <li>Case Description</li>
+                <li>Solution and Results</li>
+                <li>Conclusion and Lessons Learned</li>
+                <li>References: at least 3 bibliographic references</li>
+              </ul>
+              <p><strong>Page limit:</strong> 8 pages.</p>
+
               <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
-              
 
               <h3 class="text-success">Organization</h3>
-              <h4 id="heading-4">Industry Track Chairs</h4>                  <ul>
-                <li><b>Fábio Levy Siqueira</b> &#8212; Escola Politécnica da Universidade de São Paulo (Poli-USP), Brazil</li>                    <li><b>Graciela Hadad</b> &#8212; Universidad Nacional del Oeste y Universidad de Belgrano, Argentina</li>
-                <li><b>Alejandro Oliveros</b> &#8212; Universidad Nacional de Tres de Febrero, Argentina</li>
-                <li><b>Fernando Pinciroli</b> &#8212; Universidad Nacional de San Juan, Argentina</li>
+              <h4 id="heading-4">Chairs</h4>
+              <ul>
+                <li><b>Fernando Pinciroli</b> &#8212; Universidad Nacional de San Juan (UNSJ), Argentina</li>
+                <li><b>Fábio Levy Siqueira</b> &#8212; Universidade de São Paulo (USP), Brazil</li>
+                <li><b>Robson Fidalgo</b> &#8212; Universidade Federal de Pernambuco (UFPE), Brazil</li>
+                <li><b>Ivaldir Honório de Farias Júnior</b> &#8212; Universidade de Pernambuco (UPE), Brazil</li>
               </ul>
               <h4 id="heading-4">Program Committee</h4>
               <ul id="committee-list"></ul>
-
             </div>
           </div>
         </div>
@@ -79,22 +99,20 @@
     </div>
   </div>
 
-<!-- footer -->
+  <!-- footer -->
   <div id="footer"></div>
-    <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-<!-- footer -->
-
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
   <!-- # JS Plugins -->
   <script src="../plugins/jquery/jquery.min.js"></script>
@@ -108,5 +126,4 @@
   <script src="../js/script.js"></script>
 
 </body>
-
 </html>

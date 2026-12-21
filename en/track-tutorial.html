@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>WER2026 - Tutorials Track</title>
+  <title>WER2027 - Tutorial Track (WER-TT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
@@ -29,75 +29,88 @@
   <!-- Navigation -->
   <header class="navigation bg-tertiary">
     <div id="navbar"></div>
-
     <script>
       $(function(){
         $('#navbar').load('navbar.html')
       })
-
-      document.getElementById('change-lang').innerHTML = 'Chau'
     </script>
   </header>
   <!-- /Navigation -->
 
-  <div class="section">
+  <div class="section-sm">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-10">
           <div class="mb-5">
             <h2 class="mb-4" style="line-height:1.5">Tutorial Track (WER-TT)</h2>
+
             <div class="content">
-              <h3 id="heading-1" class="text-success">Important dates</h3>
+              <h3 id="heading-1" class="text-success">Important Dates</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
-              <p>The proposed tutorials should last 3 hours.</p>
+              <p>Submissions to this track must include a proposal for a 3-hour tutorial.</p>
+              <p>Tutorial proposals should contain the following information:</p>
+              <ul>
+                <li>Abstract and Keywords</li>
+                <li>Objective (2-3 sentences)</li>
+                <li>Outline of main topics</li>
+                <li>Target audience</li>
+                <li>Presenters’ bios (2-4 sentences for each presenter)</li>
+                <li>References: no more than 3 bibliographic references</li>
+              </ul>
+              <p><strong>Page limit:</strong> 2 pages.</p>
+
+              <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
+
               <h3 class="text-success">Organization</h3>
               <h4 id="heading-4">Chairs</h4>
               <ul>
-                <li><b>Maria Lencastre</b> &#8212; Universidade de Pernambuco, Brazil</li>
-                <li><b>Paula Angeleri</b> &#8212; Universidade de Belgrano, Argentina</li>
+                <li><b>Johnny Marques</b> &#8212; Instituto Tecnológico de Aeronáutica (ITA), Brazil</li>
               </ul>
               <h4 id="heading-4">Program Committee</h4>
               <ul id="committee-list"></ul>
-              
             </div>
           </div>
         </div>
       </div>
     </div>
-    
-<!-- footer -->
+  </div>
+
+  <!-- footer -->
   <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-<!-- footer -->
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
-    <!-- # JS Plugins -->
-    <script src="../plugins/jquery/jquery.min.js"></script>
-    <script src="../plugins/bootstrap/bootstrap.min.js"></script>
-    <script src="../plugins/slick/slick.min.js"></script>
-    <script src="../plugins/scrollmenu/scrollmenu.min.js"></script>
-    <script src="../js/cfp_fechasGenerico.js"></script>
-    <script src="../js/program_comite_loader.js"></script>
+  <!-- # JS Plugins -->
+  <script src="../plugins/jquery/jquery.min.js"></script>
+  <script src="../plugins/bootstrap/bootstrap.min.js"></script>
+  <script src="../plugins/slick/slick.min.js"></script>
+  <script src="../plugins/scrollmenu/scrollmenu.min.js"></script>
+  <script src="../js/cfp_fechasGenerico.js"></script>
+  <script src="../js/program_comite_loader.js"></script>
 
-    <!-- Main Script -->
-    <script src="../js/script.js"></script>
+  <!-- Main Script -->
+  <script src="../js/script.js"></script>
+
 </body>
 </html>

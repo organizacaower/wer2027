@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>WER2026 Master's and Doctoral Track</title>
+  <title>WER2027 - Master's and Doctoral Track (WER-MDT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
@@ -29,80 +29,79 @@
   <!-- Navigation -->
   <header class="navigation bg-tertiary">
     <div id="navbar"></div>
-
     <script>
       $(function(){
         $('#navbar').load('navbar.html')
       })
-
-      document.getElementById('change-lang').innerHTML = 'Chau'
     </script>
   </header>
   <!-- /Navigation -->
 
-  <div class="section">
+  <div class="section-sm">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-10">
           <div class="mb-5">
-            <h2 class="mb-4" style="line-height:1.5">Master's and Doctoral Track (WER-MDT)
-            </h2>
+            <h2 class="mb-4" style="line-height:1.5">Master’s and Doctoral Track (WER-MDT)</h2>
 
             <div class="content">
-              <h3 id="heading-1" class="text-success">Important dates</h3>
+              <h3 id="heading-1" class="text-success">Important Dates</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
               <p>
-                It is recommended, although not mandatory, that the research be at an intermediate
-                stage so that the experts’ suggestions can be incorporated into the work.
+                MSc and PhD submissions must be in progress. Although this is not compulsory, we recommend that the
+                research is at an intermediate stage so that experts' suggestions could be included in the MSc and PhD
+                work. Works will receive feedback from the Program Committee including questions and suggestions about
+                their content. Authors should use these comments to prepare the paper's final version.
               </p>
-
               <p>
-                During the event, the selected papers must be presented by the students. In this
-                session, they will receive constructive feedback and positive critique from a panel
-                of invited experts in the field of Requirements Engineering, as well as from the audience.
+                During the event, the selected MSc and PhD works will be presented by the students. They will receive
+                feedback and constructive criticism from a panel of invited researchers in the field of requirements
+                engineering, as well as from the audience.
               </p>
+              <p><strong>Page limit:</strong> MSc: 7 pages | PhD: 10 pages.</p>
+
               <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
-              
 
               <h3 class="text-success">Organization</h3>
               <h4 id="heading-4">Chairs</h4>
               <ul>
-                <li><b>Márcia Lucena</b> &#8212; Universidade Federal de Rio Grande do Norte, Brazil</li>
-                <li><b>Renato Bulcão</b> &#8212; Universidade Federal Goiás (UFG), Brazil</li>
+                <li><b>Marcia Lucena</b> &#8212; Universidade Federal do Rio Grande do Norte (UFRN), Brazil</li>
+                <li><b>Henrique Prado de Sá Sousa</b> &#8212; Universidade Federal do Estado do Rio de Janeiro (UNIRIO), Brazil</li>
               </ul>
               <h4 id="heading-4">Program Committee</h4>
               <ul id="committee-list"></ul>
-              
             </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
-<!-- footer -->
+  <!-- footer -->
   <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-<!-- footer -->
-
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
   <!-- # JS Plugins -->
   <script src="../plugins/jquery/jquery.min.js"></script>

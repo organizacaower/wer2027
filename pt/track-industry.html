@@ -1,15 +1,12 @@
-<!DOCTYPE html>
-
-
+﻿<!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
   <meta charset="utf-8">
-  <title>WER2026 - Industry Track</title>
+  <title>WER2027 - Industry Track (WER-IT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
-  <link rel="shortcut icon" href="../images/wer/lwer.png" type="image/x-icon">
+  <link rel="shortcut icon" href="../images/wer/wer.png" type="image/x-icon">
   <link rel="icon" href="../images/wer/wer.png" type="image/x-icon">
 
   <!-- # Google Fonts -->
@@ -29,23 +26,18 @@
 </head>
 
 <body data-track="IT">
+  <!-- Navigation -->
+  <header class="navigation bg-tertiary">
+    <div id="navbar"></div>
+    <script>
+      $(function(){
+        $('#navbar').load('navbar.html')
+      })
+    </script>
+  </header>
+  <!-- /Navigation -->
 
-    <!-- Navigation -->
-    <header class="navigation bg-tertiary">
-      <div id="navbar"></div>
-  
-      <script>
-        $(function(){
-          $('#navbar').load('navbar.html')
-        })
-        
-  
-        document.getElementById('change-lang').innerHTML = 'Chau'
-      </script>
-    </header>
-
-
-  <div class="section">
+  <div class="section-sm">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-10">
@@ -53,75 +45,85 @@
             <h2 class="mb-4" style="line-height:1.5">Industry Track (WER-IT)</h2>
 
             <div class="content">
-              <h3 id="heading-1" class="text-success">Datas importantes</h3>
+              <h3 id="heading-1" class="text-success">Datas Importantes</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
-              <p> A track Industrial visa promover a cooperação entre a academia e a indústria.</p>
+              <p>
+                Esta trilha recebe relatos de experiência e estudos de caso que descrevam a aplicação de práticas,
+                métodos, técnicas e ferramentas de Engenharia de Requisitos em cenários industriais reais. As submissões
+                podem abordar desafios práticos, soluções adotadas, lições aprendidas, iniciativas bem-sucedidas e
+                experiências malsucedidas, fornecendo insights úteis para outros profissionais e organizações.
+              </p>
+              <p>
+                Os artigos submetidos à Industry Track serão avaliados principalmente com base em sua relevância prática,
+                aplicabilidade, clareza da experiência relatada e lições aprendidas, e não pelas contribuições teóricas
+                ou científicas esperadas em artigos de pesquisa.
+              </p>
+              <p>Os artigos de apresentação de caso devem conter os seguintes elementos:</p>
+              <ul>
+                <li>Resumo (Abstract) e Palavras-chave (Keywords)</li>
+                <li>Introdução</li>
+                <li>Descrição do Caso</li>
+                <li>Solução e Resultados</li>
+                <li>Conclusão e Lições Aprendidas</li>
+                <li>Referências: pelo menos 3 referências bibliográficas</li>
+              </ul>
+              <p><strong>Limite de páginas:</strong> 8 páginas.</p>
+
               <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
 
-
-              <h3 id="heading-1" class="text-success">Organização</h3>
-
+              <h3 class="text-success">Organização</h3>
+              <h4 id="heading-4">Coordenação da trilha</h4>
               <ul>
-                <li>
-                  <h4 id="heading-4">Industry Track Chairs</h4>
-                  <ul>
-                    <li>Fábio Levy Siqueira, Escola Politécnica da Universidade de São Paulo (Poli-USP), Brasil</li>
-                    <li>Graciela Hadad,  Universidad Nacional del Oeste y Universidad de Belgrano, Argentina</li>
-                    <li>Alejandro Oliveros, Universidad Nacional de Tres de Febrero, Argentina</li>
-                    <li>Fernando Pinciroli, Universidad Nacional de San Juan, Argentina</li>
-                  </ul>
-                </li>
-                <li>
-                  <h4 id="heading-4">Program Committee</h4>
-                  <ul id="committee-list"></ul>
-                </li>
+                <li><b>Fernando Pinciroli</b> &#8212; Universidad Nacional de San Juan (UNSJ), Argentina</li>
+                <li><b>Fábio Levy Siqueira</b> &#8212; Universidade de São Paulo (USP), Brasil</li>
+                <li><b>Robson Fidalgo</b> &#8212; Universidade Federal de Pernambuco (UFPE), Brasil</li>
+                <li><b>Ivaldir Honório de Farias Júnior</b> &#8212; Universidade de Pernambuco (UPE), Brasil</li>
               </ul>
-
+              <h4 id="heading-4">Comitê de Programa</h4>
+              <ul id="committee-list"></ul>
             </div>
           </div>
         </div>
       </div>
     </div>
   </div>
-  
-<!-- footer -->
-    <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-    
-<!-- footer -->
 
+  <!-- footer -->
+  <div id="footer"></div>
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
   <!-- # JS Plugins -->
   <script src="../plugins/jquery/jquery.min.js"></script>
   <script src="../plugins/bootstrap/bootstrap.min.js"></script>
   <script src="../plugins/slick/slick.min.js"></script>
   <script src="../plugins/scrollmenu/scrollmenu.min.js"></script>
-  <script src="./js/cargar_fechas_it.js"></script>
-
-  <!-- Main Script -->
-  <script src="../js/script.js"></script>
   <script src="../js/cfp_fechasGenerico.js"></script>
   <script src="../js/program_comite_loader.js"></script>
 
-</body>
+  <!-- Main Script -->
+  <script src="../js/script.js"></script>
 
+</body>
 </html>

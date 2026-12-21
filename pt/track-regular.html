@@ -1,15 +1,12 @@
-<!DOCTYPE html>
-
-
+﻿<!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
   <meta charset="utf-8">
-  <title>WER2026 - Track de investigación (WER-RT)</title>
+  <title>WER2027 - Regular Research Track (WER-RRT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
-  <link rel="shortcut icon" href="../images/wer/lwer.png" type="image/x-icon">
+  <link rel="shortcut icon" href="../images/wer/wer.png" type="image/x-icon">
   <link rel="icon" href="../images/wer/wer.png" type="image/x-icon">
 
   <!-- # Google Fonts -->
@@ -26,97 +23,91 @@
   <!-- # Main Style Sheet -->
   <link rel="stylesheet" href="../css/style.css">
   <script src="https://code.jquery.com/jquery-1.10.2.js"></script>
-  </head>
+</head>
 
 <body data-track="RRT">
   <!-- Navigation -->
   <header class="navigation bg-tertiary">
     <div id="navbar"></div>
-
     <script>
       $(function(){
         $('#navbar').load('navbar.html')
       })
-      
-
-      document.getElementById('change-lang').innerHTML = 'Chau'
     </script>
   </header>
-
+  <!-- /Navigation -->
 
   <div class="section-sm">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-10">
           <div class="mb-5">
-            <h2 class="mb-4" style="line-height:1.5">Regular Research Track (WER-RT)</h2>
+            <h2 class="mb-4" style="line-height:1.5">Regular Research Track (WER-RRT)</h2>
 
             <div class="content">
-              <h3 id="heading-1" class="text-success">Datas importantes</h3>
+              <h3 id="heading-1" class="text-success">Datas Importantes</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
+              <p>
+                Esta trilha recebe contribuições originais de pesquisa em Engenharia de Requisitos, incluindo estudos
+                empíricos, revisões sistemáticas de literatura, surveys, propostas metodológicas, contribuições teóricas
+                e avaliações de métodos, técnicas, ferramentas e processos.
+              </p>
+              <p><strong>Limite de páginas:</strong> 14 páginas.</p>
 
               <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
-              
-              <h3 id="heading-1" class="text-success">Organização</h3>
 
+              <h3 class="text-success">Organização</h3>
+              <h4 id="heading-4">Coordenação da trilha</h4>
               <ul>
-                <li>
-                  <h4 id="heading-4">Coordenação da trilha
-                  </h4>
-                  <ul>
-                    <li>Marcela Ridao, Universidad Nacional del Centro de la Provincia de Buenos Aires, Argentina</li>
-                    <li>Henrique Prado de Sá Sousa,Universidade Federal do Estado do Rio de Janeiro (UNIRIO), Brasil</li>
-                    <li>Pablo Thomas, Universidad Nacional de La Plata, Argentina</li>
-                  </ul>
-                </li>
-                <li>
-                  <h4 id="heading-4">Comitê do programa</h4>
-                  <ul id="committee-list"></ul>
-                </li>
+                <li><b>Pablo Thomas</b> &#8212; Universidad Nacional de La Plata (UNLP), Argentina</li>
+                <li><b>Renato Bulcão</b> &#8212; Universidade Federal de Goiás (UFG), Brasil</li>
+                <li><b>Isabel Sofia Sousa Brito</b> &#8212; Instituto Politécnico de Beja (IPBeja), Portugal</li>
               </ul>
-
+              <h4 id="heading-4">Comitê de Programa</h4>
+              <ul id="committee-list"></ul>
             </div>
           </div>
         </div>
       </div>
     </div>
+  </div>
 
-<!-- footer -->
+  <!-- footer -->
   <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-<!-- footer -->
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
-    <!-- # JS Plugins -->
-    <script src="../plugins/jquery/jquery.min.js"></script>
-    <script src="../plugins/bootstrap/bootstrap.min.js"></script>
-    <script src="../plugins/slick/slick.min.js"></script>
-    <script src="../plugins/scrollmenu/scrollmenu.min.js"></script>
+  <!-- # JS Plugins -->
+  <script src="../plugins/jquery/jquery.min.js"></script>
+  <script src="../plugins/bootstrap/bootstrap.min.js"></script>
+  <script src="../plugins/slick/slick.min.js"></script>
+  <script src="../plugins/scrollmenu/scrollmenu.min.js"></script>
+  <script src="../js/cfp_fechasGenerico.js"></script>
+  <script src="../js/program_comite_loader.js"></script>
 
-    <!-- Main Script -->
-    <script src="../js/script.js"></script>
-    <script src="./js/cargar_fechas.js"></script>
-    <script src="../js/cfp_fechasGenerico.js"></script>
-    <script src="../js/program_comite_loader.js"></script>
+  <!-- Main Script -->
+  <script src="../js/script.js"></script>
 
 </body>
-
 </html>

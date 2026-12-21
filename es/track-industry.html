@@ -1,15 +1,12 @@
-<!DOCTYPE html>
-
-
-<html lang="pt-br">
-
+﻿<!DOCTYPE html>
+<html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>WER2026 - Industry Track</title>
+  <title>WER2027 - Industry Track (WER-IT)</title>
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
   <meta name="description" content="This is meta description">
   <meta name="author" content="Themefisher">
-  <link rel="shortcut icon" href="../images/wer/lwer.png" type="image/x-icon">
+  <link rel="shortcut icon" href="../images/wer/wer.png" type="image/x-icon">
   <link rel="icon" href="../images/wer/wer.png" type="image/x-icon">
 
   <!-- # Google Fonts -->
@@ -29,86 +26,93 @@
 </head>
 
 <body data-track="IT">
+  <!-- Navigation -->
+  <header class="navigation bg-tertiary">
+    <div id="navbar"></div>
+    <script>
+      $(function(){
+        $('#navbar').load('navbar.html')
+      })
+    </script>
+  </header>
+  <!-- /Navigation -->
 
-    <!-- Navigation -->
-    <header class="navigation bg-tertiary">
-      <div id="navbar"></div>
-  
-      <script>
-        $(function(){
-          $('#navbar').load('navbar.html')
-        })
-        
-  
-        document.getElementById('change-lang').innerHTML = 'Chau'
-      </script>
-    </header>
-
-
-  <div class="section">
+  <div class="section-sm">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-lg-10">
           <div class="mb-5">
-            <h2 class="mb-4" style="line-height:1.5">Track de la Industria (WER-IT)</h2>
+            <h2 class="mb-4" style="line-height:1.5">Industry Track (WER-IT)</h2>
 
             <div class="content">
-              <h3 id="heading-1" class="text-success">Fechas importantes</h3>
+              <h3 id="heading-1" class="text-success">Fechas Importantes</h3>
               <!-- Fechas -->
               <ul id="fechas-lista"></ul>
+
               <!-- INFORMACION ESPECIFICA DEL CFP -->
-              <p>El track de la Industria busca promover la cooperación entre el mundo académico y la industria.</p>
+              <p>
+                Este track recibe relatos de experiencia y estudios de caso que describan la aplicación de prácticas,
+                métodos, técnicas y herramientas de Ingeniería de Requisitos en entornos industriales reales. Los envíos
+                pueden abordar desafíos prácticos, soluciones adoptadas, lecciones aprendidas, iniciativas exitosas y
+                experiencias no exitosas, aportando aprendizajes útiles para otros profesionales y organizaciones.
+              </p>
+              <p>
+                Los artículos enviados al Industry Track serán evaluados principalmente por su relevancia práctica,
+                aplicabilidad, claridad de la experiencia reportada y lecciones aprendidas, más que por las
+                contribuciones teóricas o científicas esperadas en artículos de investigación.
+              </p>
+              <p>Los artículos de presentación de casos deben contener los siguientes elementos:</p>
+              <ul>
+                <li>Resumen (Abstract) y Palabras Clave (Keywords)</li>
+                <li>Introducción</li>
+                <li>Descripción del Caso</li>
+                <li>Solución y Resultados</li>
+                <li>Conclusión y Lecciones Aprendidas</li>
+                <li>Referencias: al menos 3 referencias bibliográficas</li>
+              </ul>
+              <p><strong>Límite de páginas:</strong> 8 páginas.</p>
+
               <!-- Topicos de interes -->
               <div class="content">
                 <div id="temas-container"></div>
               </div>
-              <!-- Instrucciones de submision (Incrustamos porque son todos iguales)-->
-               <div class="content">
+
+              <!-- Instrucciones de submision (Incrustamos porque son todos iguales) -->
+              <div class="content">
                 <div id="instrucciones-container"></div>
               </div>
 
-
-              <h3 id="heading-1" class="text-success">Organización</h3>
-
+              <h3 class="text-success">Organización</h3>
+              <h4 id="heading-4">Coordinadores del track</h4>
               <ul>
-                <li>
-                  <h4 id="heading-4">Industry Track Chairs</h4>
-                  <ul>
-                    <li>Fábio Levy Siqueira, Escola Politécnica da Universidade de São Paulo (Poli-USP), Brasil</li>
-                    <li>Graciela Hadad,  Universidad Nacional del Oeste y Universidad de Belgrano, Argentina</li>
-                    <li>Alejandro Oliveros, Universidad Nacional de Tres de Febrero, Argentina</li>
-                    <li>Fernando Pinciroli, Universidad Nacional de San Juan, Argentina</li>
-                  </ul>
-                </li>
-                <li>
-                  <h4 id="heading-4">Comité de Programa</h4>
-                  <ul id="committee-list"></ul>
-                </li>
+                <li><b>Fernando Pinciroli</b> &#8212; Universidad Nacional de San Juan (UNSJ), Argentina</li>
+                <li><b>Fábio Levy Siqueira</b> &#8212; Universidade de São Paulo (USP), Brasil</li>
+                <li><b>Robson Fidalgo</b> &#8212; Universidade Federal de Pernambuco (UFPE), Brasil</li>
+                <li><b>Ivaldir Honório de Farias Júnior</b> &#8212; Universidade de Pernambuco (UPE), Brasil</li>
               </ul>
-
+              <h4 id="heading-4">Comité de Programa</h4>
+              <ul id="committee-list"></ul>
             </div>
           </div>
         </div>
       </div>
     </div>
   </div>
-  
-<!-- footer -->
-    <div id="footer"></div>
-    <script>
-      $(function(){
-        $('#footer').load('footer.html')
-      })
-      $(function(){
-        $('#temas-container').load('topics-content.html');
-      });
-      $(function(){
-        $('#instrucciones-container').load('submision-instruction.html');
-      });
-    </script>
-    
-<!-- footer -->
 
+  <!-- footer -->
+  <div id="footer"></div>
+  <script>
+    $(function(){
+      $('#footer').load('footer.html')
+    })
+    $(function(){
+      $('#temas-container').load('topics-content.html');
+    });
+    $(function(){
+      $('#instrucciones-container').load('submision-instruction.html');
+    });
+  </script>
+  <!-- footer -->
 
   <!-- # JS Plugins -->
   <script src="../plugins/jquery/jquery.min.js"></script>
@@ -122,5 +126,4 @@
   <script src="../js/script.js"></script>
 
 </body>
-
 </html>
