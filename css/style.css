@@ -10152,3 +10152,22 @@ img.profile-img {
 .important-button:hover{
   color: black;
 }
+[data-bs-target="#temasCollapse"]::after {
+  display: none !important;
+}
+[data-bs-target="#temasCollapse"][aria-expanded="false"],
+[data-bs-target="#temasCollapse"][aria-expanded="false"]:hover,
+[data-bs-target="#temasCollapse"][aria-expanded="false"]:focus,
+[data-bs-target="#temasCollapse"][aria-expanded="false"]:active {
+  background: #e0f2e5 !important;
+  color: #3f9457 !important;
+  border-color: #51B56D !important;
+}
+[data-bs-target="#temasCollapse"][aria-expanded="true"],
+[data-bs-target="#temasCollapse"][aria-expanded="true"]:hover,
+[data-bs-target="#temasCollapse"][aria-expanded="true"]:focus,
+[data-bs-target="#temasCollapse"][aria-expanded="true"]:active {
+  background: #51B56D !important;
+  color: #fff !important;
+  border-color: #51B56D !important;
+}
